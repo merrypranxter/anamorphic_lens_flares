@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Generated outputs
+gallery/*
+!gallery/.gitkeep
+*.npy
+flare_profile.json
+
+# OS
+.DS_Store
